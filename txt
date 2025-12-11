@@ -1,0 +1,9 @@
+pip install -U langchain
+pip install IPython
+pip install -U langchain-anthropic
+
+# localServer
+pip install -U "langgraph-cli[inmem]"
+cd ke folder kosong:  langgraph new C:\Users\ASUS\OneDrive\Dokumen\PKL\LangGraph\localServer --template new-langgraph-project-python
+PS C:\Users\ASUS\OneDrive\Dokumen\PKL\LangGraph> cd C:\Users\ASUS\OneDrive\Dokumen\PKL\LangGraph\localServer                                     
+PS C:\Users\ASUS\OneDrive\Dokumen\PKL\LangGraph\localServer> pip install -e .
